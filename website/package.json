@@ -1,0 +1,12 @@
+{
+  "name": "myindiatrips-website",
+  "private": true,
+  "description": "Static copy of myindiatrips.com served by a small Node.js server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js",
+    "import": "python3 tools/import_wp.py ../../crawl site"
+  },
+  "engines": { "node": ">=18" }
+}
