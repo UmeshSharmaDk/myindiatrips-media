@@ -1,0 +1,84 @@
+{
+  "_note": "Day plans per destination for customer itineraries. Drafted by the agent from tours.json (2026-10-20); owner to confirm. No prices here: the PDF's price section shows the contact number only.",
+  "map": { "manali": "manali-5n6d", "1": "manali-5n6d", "shimla": "shimla-2n3d", "2": "shimla-2n3d", "shimla manali": "shimla-manali", "shimla + manali": "shimla-manali", "3": "shimla-manali" },
+  "templates": {
+    "manali-4n": {
+      "title": "Manali Tour Package", "duration": "4 Nights", "nights": 4, "cover": "manali-town-snow",
+      "route": ["Your city", "Manali", "Solang Valley", "Kullu", "Back home"],
+      "days": [
+        { "title": "Depart from your city towards Manali", "short": "Overnight journey to Manali", "photo": "town-street-snow", "stay": "Overnight journey",
+          "text": "Board your ride from your pickup city in the evening and travel overnight towards Manali through the Kullu valley. Relax and get ready for the mountains." },
+        { "title": "Arrive Manali & local sightseeing", "short": "Hadimba Temple, Vashisht, Mall Road", "photo": "manali-temple", "stay": "Manali",
+          "text": "Reach Manali in the morning, check in and freshen up. Visit the Hadimba Devi Temple in the cedar forest, the hot springs of Vashisht and the Tibetan monastery, then spend the evening on Mall Road. Dinner and overnight stay in Manali." },
+        { "title": "Solang Valley", "short": "Snow point and mountain views", "photo": "solang-snow", "stay": "Manali",
+          "text": "After breakfast, head to Solang Valley for wide snow fields and mountain views. Try paragliding, ropeway or snow activities at your own cost. Return to Manali for dinner and overnight stay." },
+        { "title": "Kullu & depart for home", "short": "Kullu valley, river rafting point, shawl factories", "photo": "kullu", "stay": "Overnight journey",
+          "text": "Check out after breakfast and drive to Kullu. Stop by the Beas river, the rafting point and the Kullu shawl factories, then start the overnight journey back home." },
+        { "title": "Arrive home", "short": "Drop at your pickup city", "photo": "mountains", "stay": "",
+          "text": "Arrive at your pickup city in the morning with lots of mountain memories." }
+      ],
+      "inclusions": ["Hotel stay in Manali as per the itinerary", "Daily breakfast and dinner", "Travel from and back to your pickup city", "Sightseeing as per the itinerary"]
+    },
+    "manali-5n6d": {
+      "title": "Manali Tour Package", "duration": "5 Nights 6 Days", "nights": 5, "cover": "manali-town-snow",
+      "route": ["Your city", "Manali", "Manali sightseeing", "Solang Valley", "Kullu", "Back home"],
+      "days": [
+        { "title": "Depart from your city towards Manali", "short": "Overnight journey to Manali", "photo": "town-street-snow", "stay": "Overnight journey",
+          "text": "Board your ride from your pickup city in the evening and travel overnight towards Manali through the Kullu valley." },
+        { "title": "Arrive Manali & relax", "short": "Check in, Mall Road evening", "photo": "manali-town-snow", "stay": "Manali",
+          "text": "Reach Manali, check in and rest after the journey. In the evening take a walk on Mall Road and enjoy local cafes and shopping. Dinner and overnight stay in Manali." },
+        { "title": "Manali local sightseeing", "short": "Hadimba Temple, Vashisht, Club House", "photo": "manali-temple", "stay": "Manali",
+          "text": "After breakfast visit the Hadimba Devi Temple, Vashisht hot springs, the Tibetan monastery, Van Vihar and the Club House. Dinner and overnight stay in Manali." },
+        { "title": "Solang Valley", "short": "Snow point and adventure activities", "photo": "solang-snow", "stay": "Manali",
+          "text": "Full day at Solang Valley for snow and mountain views. Adventure activities like paragliding, ropeway and snow scooter are available at your own cost. Dinner and overnight stay in Manali." },
+        { "title": "Kullu & depart for home", "short": "Kullu valley and Beas river", "photo": "kullu", "stay": "Overnight journey",
+          "text": "Check out after breakfast and drive to Kullu. Visit the Beas river side, the rafting point and the shawl factories, then start the overnight journey back home." },
+        { "title": "Arrive home", "short": "Drop at your pickup city", "photo": "mountains", "stay": "",
+          "text": "Arrive at your pickup city in the morning with memories of the mountains." }
+      ],
+      "inclusions": ["Hotel stay in Manali as per the itinerary", "Daily breakfast and dinner", "Travel from and back to your pickup city", "Sightseeing as per the itinerary"]
+    },
+    "shimla-2n3d": {
+      "title": "Shimla Tour Package", "duration": "2 Nights 3 Days", "nights": 2, "cover": "shimla-ridge-snow",
+      "route": ["Your city", "Shimla", "Kufri", "Back home"],
+      "days": [
+        { "title": "Pickup & drive to Shimla", "short": "Mall Road and The Ridge", "photo": "shimla-town-snow", "stay": "Shimla",
+          "text": "Pickup from your city and drive up to Shimla. Check in and spend the evening walking on Mall Road, The Ridge and Lakkar Bazaar. Dinner and overnight stay in Shimla." },
+        { "title": "Kufri & Shimla sightseeing", "short": "Kufri, Jakhu Temple, Christ Church", "photo": "shimla-jakhu-snow", "stay": "Shimla",
+          "text": "After breakfast visit Kufri for snow and mountain views, then Jakhu Temple and Christ Church. Free evening on Mall Road. Dinner and overnight stay in Shimla." },
+        { "title": "Checkout & return home", "short": "Drop at your pickup city", "photo": "shimla-church-snow", "stay": "",
+          "text": "After breakfast check out and drive back to your pickup city." }
+      ],
+      "inclusions": ["Hotel stay in Shimla as per the itinerary", "Daily breakfast and dinner", "Travel from and back to your pickup city", "Sightseeing as per the itinerary"]
+    },
+    "shimla-manali": {
+      "title": "Shimla Manali Tour Package", "duration": "5 Nights 6 Days", "nights": 5, "cover": "shimla-hills-view",
+      "route": ["Your city", "Shimla", "Kufri", "Manali", "Solang Valley", "Atal Tunnel & Sissu", "Back home"],
+      "days": [
+        { "title": "Pickup & drive to Shimla", "short": "Mall Road and The Ridge", "photo": "shimla-town-snow", "stay": "Shimla",
+          "text": "Pickup from your city in a private cab and drive to Shimla. Check in and spend the evening on Mall Road and The Ridge. Dinner and overnight stay in Shimla." },
+        { "title": "Kufri & Shimla sightseeing", "short": "Kufri, Jakhu Temple, Christ Church", "photo": "shimla-jakhu-snow", "stay": "Shimla",
+          "text": "After breakfast visit Kufri, then Jakhu Temple and Christ Church. Free evening at Mall Road. Dinner and overnight stay in Shimla." },
+        { "title": "Shimla to Manali via Kullu", "short": "Scenic drive along the Beas river", "photo": "kullu", "stay": "Manali",
+          "text": "Drive to Manali through the Kullu valley along the Beas river, with photo stops on the way. Check in and relax. Dinner and overnight stay in Manali." },
+        { "title": "Solang Valley", "short": "Snow point and adventure activities", "photo": "solang-snow", "stay": "Manali",
+          "text": "Full day at Solang Valley for snow and mountain views. Adventure activities are available at your own cost. Dinner and overnight stay in Manali." },
+        { "title": "Atal Tunnel & Sissu", "short": "Through the Atal Tunnel to Sissu", "photo": "sissu-waterfall", "stay": "Manali",
+          "text": "Drive through the Atal Tunnel to Sissu for snow, the waterfall and the Chandra river. Back in Manali visit Hadimba Temple and Mall Road. Dinner and overnight stay in Manali." },
+        { "title": "Checkout & return home", "short": "Drop at your pickup city", "photo": "atal-tunnel-winter", "stay": "",
+          "text": "After breakfast check out and drive back with drop at your pickup city." }
+      ],
+      "inclusions": ["Hotel stay in Shimla and Manali as per the itinerary", "Daily breakfast and dinner", "Private cab for the whole trip from your pickup city", "Sightseeing as per the itinerary, including Atal Tunnel and Sissu"]
+    },
+    "other": {
+      "title": "Tour Package", "duration": "", "nights": 0, "cover": "mountains",
+      "route": [],
+      "days": [],
+      "inclusions": ["Hotel stay as per the final itinerary", "Daily breakfast and dinner", "Travel and sightseeing as per the final itinerary"]
+    }
+  },
+  "packageTypes": {
+    "Premium": "Premium category hotels with comfortable rooms and good views",
+    "Luxury": "Luxury category hotels and resorts with premium rooms and services"
+  }
+}
